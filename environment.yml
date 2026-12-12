@@ -1,0 +1,15 @@
+name: spurs
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pandas
+  - numpy
+  - duckdb-cli
+  - python-duckdb
+  - jupyterlab
+  - matplotlib
+  - seaborn
+  - requests
+  - scikit-learn
+  - pip
