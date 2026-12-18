@@ -1,5 +1,5 @@
 -- Zapytanie pokazuje forme Tottenhamu, sume punktow uzyskana w obecnym i 4 poprzednich meczach.
--- Uruchom z katalogu projektu:  duckdb spurs.duckdb < 04_forma_spurs.sql
+-- Uruchom z katalogu projektu:  duckdb spurs.duckdb < sql/04_forma_spurs.sql
 with allmatches as (
         Select HomeTeam, Case
         when FTHG > FTAG then 3
@@ -18,4 +18,5 @@ with allmatches as (
 select date, punkty, sum(punkty) over (
         order by date
         rows between 4 preceding
-        and 0 following) as forma from allmatches;
+        and current row) as forma from allmatches
+        order by date;
