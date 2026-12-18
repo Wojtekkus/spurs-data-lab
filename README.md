@@ -25,6 +25,7 @@ duckdb spurs.duckdb < sql/01_zaladuj.sql
 |---|---|
 | `sql/02_tabela_ligowa.sql` | tabela ligowa sezonu 2025/26 |
 | `sql/03_miejsca_spurs.sql` | miejsce Tottenhamu w każdym sezonie 2021/22–2025/26 |
+| `sql/04_forma_spurs.sql`   | forma Tottenhamu w obecnym i 4 poprxednich meczach sezonu 25/26|
 
 ## Wnioski
 _(tu wykresy i najciekawsze odkrycia)_
