@@ -17,7 +17,14 @@ Analiza danych Premier League ze szczególnym uwzględnieniem Tottenhamu Hotspur
 conda env create -f environment.yml
 conda activate spurs
 bash scripts/pobierz_dane.sh
+duckdb spurs.duckdb < sql/01_zaladuj.sql
 ```
+
+## Analizy SQL
+| Plik | Co pokazuje |
+|---|---|
+| `sql/02_tabela_ligowa.sql` | tabela ligowa sezonu 2025/26 |
+| `sql/03_miejsca_spurs.sql` | miejsce Tottenhamu w każdym sezonie 2021/22–2025/26 |
 
 ## Wnioski
 _(tu wykresy i najciekawsze odkrycia)_
